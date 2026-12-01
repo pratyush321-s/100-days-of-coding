@@ -1,0 +1,21 @@
+
+#include <stdio.h>
+
+enum Week {
+    MONDAY = 1,
+    TUESDAY,
+    WEDNESDAY,
+    THURSDAY,
+    FRIDAY
+};
+
+int main()
+{
+    printf("Monday = %d\n", MONDAY);
+    printf("Tuesday = %d\n", TUESDAY);
+    printf("Wednesday = %d\n", WEDNESDAY);
+    printf("Thursday = %d\n", THURSDAY);
+    printf("Friday = %d\n", FRIDAY);
+
+    return 0;
+}
